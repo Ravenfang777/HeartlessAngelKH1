@@ -6,7 +6,7 @@ assets:
   method: copy
   source:
   - name: remastered/xw_ex_5200.wpn/-244c0.cvbl
-- name: remastered/xw_ex_5200.wpn/-245c1.dds
+- name: remastered/xw_ex_5200.wpn/-245c0.dds
   method: copy
   source:
-  - name: remastered/xw_ex_5200.wpn/-245c1.dds
+  - name: remastered/xw_ex_5200.wpn/-245c0.dds
