@@ -9,4 +9,4 @@ assets:
 - name: remastered/xw_ex_5200.wpn/-245c0.dds
   method: copy
   source:
-  - name: remastered/xw_ex_5200.wpn/-245c0.dds
+  - name: remastered/xx_ex_5200.wpn/-245c0.dds
